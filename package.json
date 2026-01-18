@@ -1,0 +1,17 @@
+{
+  "name": "nse-butler",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "p-limit": "^6.1.0",
+    "papaparse": "^5.4.1"
+  }
+}
